@@ -489,14 +489,14 @@ Stock-Market-Prediction/
 
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/placeholder?v=4" width="100" style="border-radius:50%" alt="Harsh Soni"/>
+<img src="https://avatars.githubusercontent.com/u/placeholder?v=4" width="100" style="border-radius:50%" alt="Tarun"/>
 
-### Harsh Soni
+### Tarun Raju
 **Data Analyst**
 
 *Passionate about transforming raw data into actionable intelligence through end-to-end analytical pipelines.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-soni-data-analyst)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tarunsagiraju)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
 
 </div>
@@ -509,6 +509,6 @@ Stock-Market-Prediction/
 
 **⭐ If you found this project helpful, please consider giving it a star!**
 
-*Built with ❤️ by Harsh Soni — Data never lies, but it needs the right analyst to speak.*
+*Built with ❤️ by Tarun  — Data never lies, but it needs the right analyst to speak.*
 
 </div>
